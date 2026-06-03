@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="chg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a1a"/>
+      <stop offset="100%" stop-color="#1a1a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="20" fill="url(#chg1)"/>
+  <!-- Chip body -->
+  <rect x="100" y="100" width="200" height="200" rx="16" fill="#1a1a2e" stroke="#333" stroke-width="2"/>
+  <!-- Chip details -->
+  <rect x="115" y="115" width="170" height="170" rx="10" fill="#0d0d1a"/>
+  <!-- Circuit patterns -->
+  <line x1="200" y1="115" x2="200" y2="285" stroke="#2a2a4a" stroke-width="1"/>
+  <line x1="115" y1="200" x2="285" y2="200" stroke="#2a2a4a" stroke-width="1"/>
+  <!-- Pins -->
+  <rect x="90" y="140" width="10" height="120" rx="2" fill="#333"/>
+  <rect x="300" y="140" width="10" height="120" rx="2" fill="#333"/>
+  <rect x="140" y="90" width="120" height="10" rx="2" fill="#333"/>
+  <rect x="140" y="300" width="120" height="10" rx="2" fill="#333"/>
+  <!-- Center glow -->
+  <circle cx="200" cy="200" r="40" fill="#4af" opacity="0.15"/>
+  <circle cx="200" cy="200" r="20" fill="#4af" opacity="0.25"/>
+  <text x="200" y="205" text-anchor="middle" fill="#6cf" font-size="14" font-family="sans-serif" font-weight="bold">A18 Pro</text>
+</svg>

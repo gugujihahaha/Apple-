@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bag1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a2e1a"/>
+      <stop offset="100%" stop-color="#0d1a0d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="20" fill="url(#bag1)"/>
+  <!-- Battery body -->
+  <rect x="120" y="100" width="160" height="220" rx="24" fill="#1a2e1a" stroke="#2a4a2a" stroke-width="3"/>
+  <!-- Battery terminal -->
+  <rect x="170" y="80" width="60" height="20" rx="6" fill="#2a4a2a"/>
+  <!-- Battery fill level -->
+  <rect x="135" y="140" width="130" height="150" rx="16" fill="#28c840" opacity="0.6"/>
+  <!-- Charge icon -->
+  <path d="M200 170 L175 210 L190 210 L180 260 L225 210 L210 210 L220 170 Z" fill="#fff" opacity="0.8"/>
+  <text x="200" y="355" text-anchor="middle" fill="#86868b" font-size="14" font-family="sans-serif">超长续航</text>
+</svg>

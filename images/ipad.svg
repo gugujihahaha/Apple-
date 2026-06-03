@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 350" fill="none">
+  <defs>
+    <linearGradient id="ipg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f0f5"/>
+      <stop offset="100%" stop-color="#e0e0e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="350" rx="12" fill="url(#ipg1)"/>
+  <rect x="30" y="30" width="240" height="290" rx="16" fill="#1d1d1f"/>
+  <rect x="38" y="38" width="224" height="274" rx="12" fill="#2a2a3a"/>
+  <!-- Content inside screen -->
+  <rect x="55" y="55" width="100" height="80" rx="6" fill="#3d3d50"/>
+  <rect x="165" y="55" width="80" height="40" rx="4" fill="#3d3d50"/>
+  <rect x="165" y="105" width="80" height="80" rx="4" fill="#3d3d50" opacity="0.5"/>
+  <rect x="55" y="150" width="190" height="60" rx="4" fill="#3d3d50" opacity="0.6"/>
+  <rect x="55" y="220" width="190" height="30" rx="4" fill="#3d3d50" opacity="0.3"/>
+  <text x="150" y="340" text-anchor="middle" fill="#86868b" font-size="14" font-family="sans-serif">iPad Pro</text>
+</svg>
